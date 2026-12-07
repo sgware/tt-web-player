@@ -9,9 +9,6 @@ Vite + React + TypeScript app styled with Tailwind CSS v4 and
 The compiled HTML and JavaScript for this project can be downloaded from the
 [`dist` branch](https://github.com/sgware/tt-web-player/tree/dist).
 
- but the
-compiled HTML and JavaScript can be downloaded from the 
-
 ## Build from Source
 
 This project can be download using [Git](https://git-scm.com) and built from
