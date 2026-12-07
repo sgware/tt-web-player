@@ -7,7 +7,7 @@ Vite + React + TypeScript app styled with Tailwind CSS v4 and
 ## Download
 
 The compiled HTML and JavaScript for this project can be downloaded from the
-[dist branch](tree/dist).
+[`dist` branch](/sgware/tt-web-player/tree/dist).
 
  but the
 compiled HTML and JavaScript can be downloaded from the 
@@ -35,7 +35,7 @@ configured in [`src/config/settings.ts`](src/config/settings.ts) (default:
 Every push to the `main` branch runs
 [`.github/workflows/build.yml`](.github/workflows/build.yml), which builds the
 web player and publishes only the compiled files to the
-[`dist` branch](tree/dist) branch. The
+[`dist` branch](/sgware/tt-web-player/tree/dist). The
 [Tandem Tales Web Server](https://github.com/sgware/tt-web) Docker image
 downloads that branch into its `/play` directory when its built.
 
