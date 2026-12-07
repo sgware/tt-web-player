@@ -4,13 +4,22 @@ A web client for playing [Tadem Tales](https://sgware.github.io/tt) made with
 Vite + React + TypeScript app styled with Tailwind CSS v4 and
 [shadcn/ui](https://ui.shadcn.com).
 
-## Requirements
+## Download
 
-This project requires Node.JS and Git to be installed in the device that this project is runnning.
+The compiled HTML and JavaScript for this project can be downloaded from the
+[dist branch](tree/dist).
+
+ but the
+compiled HTML and JavaScript can be downloaded from the 
 
 ## Build from Source
 
+This project can be download using [Git](https://git-scm.com) and built from
+source using [Node.JS](https://nodejs.org):
+
 ```bash
+git clone https://github.com/sgware/tt-web-player.git
+cd tt-web-player
 npm install
 npm run dev            # dev server at http://localhost:5173
 npm run build          # production build
@@ -23,10 +32,12 @@ configured in [`src/config/settings.ts`](src/config/settings.ts) (default:
 
 ## GitHub Workflow Build
 
-Every push to `main` runs [`.github/workflows/build.yml`](.github/workflows/build.yml),
-which builds the client and publishes only the compiled files (`dist/`) to
-this repository's `dist` branch. The `tt-web` Docker image downloads that
-branch into its `/play` directory when its built.
+Every push to the `main` branch runs
+[`.github/workflows/build.yml`](.github/workflows/build.yml), which builds the
+web player and publishes only the compiled files to the
+[`dist` branch](tree/dist) branch. The
+[Tandem Tales Web Server](https://github.com/sgware/tt-web) Docker image
+downloads that branch into its `/play` directory when its built.
 
 ## Survey Questions
 
